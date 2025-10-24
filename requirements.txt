@@ -1,0 +1,14 @@
+# FastAPI и сервер
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+
+# PDF обработка
+pdfplumber==0.11.4
+
+# Валидация данных
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Утилиты
+python-dotenv==1.0.1
